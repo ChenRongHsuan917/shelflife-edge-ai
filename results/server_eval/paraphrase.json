@@ -1,0 +1,57 @@
+{
+ "accuracy": 1.0,
+ "correct": 30,
+ "n": 30,
+ "ci95": [
+  0.8864829086095221,
+  1
+ ],
+ "intents_all_correct": 6,
+ "intents": 6,
+ "per_intent": [
+  {
+   "intent": "Expiring within 14 days",
+   "zh": "14 天內過期",
+   "correct": 5,
+   "n": 5,
+   "all_correct": true
+  },
+  {
+   "intent": "Low stock",
+   "zh": "快用完",
+   "correct": 5,
+   "n": 5,
+   "all_correct": true
+  },
+  {
+   "intent": "Today's medication",
+   "zh": "今天的藥",
+   "correct": 5,
+   "n": 5,
+   "all_correct": true
+  },
+  {
+   "intent": "Drug dosage lookup",
+   "zh": "查藥品用法",
+   "correct": 5,
+   "n": 5,
+   "all_correct": true
+  },
+  {
+   "intent": "Item stock lookup",
+   "zh": "查單一品項",
+   "correct": 5,
+   "n": 5,
+   "all_correct": true
+  },
+  {
+   "intent": "Out of scope (no tool)",
+   "zh": "範圍外問題",
+   "correct": 5,
+   "n": 5,
+   "all_correct": true
+  }
+ ],
+ "p50": 0.390756099979626,
+ "p95": 0.44875059998594224
+}

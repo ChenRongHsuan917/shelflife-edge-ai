@@ -1,0 +1,802 @@
+[
+ {
+  "id": 1,
+  "license": "衛署藥製字第046146號",
+  "name": "\"黃氏\" 剋黴寧乳膏",
+  "en": "KMENIN CREAM \"H.S.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/49ae60b3-3434-48a4-94d0-417f6474fb29?c=2",
+  "file": "衛署藥製字第046146號-20261123(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 2,
+  "license": "衛署藥製字第039648號",
+  "name": "新可乳膏",
+  "en": "Neocort Cream ",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/2f909662-705d-4a8f-846c-22117b798ca5?c=2",
+  "file": "衛署藥製字第039648號-20221115-003.pdf"
+ },
+ {
+  "id": 3,
+  "license": "衛署藥製字第044270號",
+  "name": "\"南光\" 歐克胃膠囊２０毫克",
+  "en": "OKWE CAPSULES 20MG \"N.K.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/4acdc420-0ed5-4784-9fd2-3b272416ff41?c=2",
+  "file": "衛署藥製字第044270號-20231102-002.pdf"
+ },
+ {
+  "id": 4,
+  "license": "衛署藥製字第026103號",
+  "name": "\"中美\" 鼻速通樂膠囊",
+  "en": "BISUTON CAPSULES \"C.M.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/5ff8edab-3c79-4b5e-b584-2ee5008f6266_0?c=2",
+  "file": "鼻速通樂-外盒-107-06-25.pdf"
+ },
+ {
+  "id": 5,
+  "license": "衛部藥輸字第028004號",
+  "name": "犀樂挺膜衣錠20毫克",
+  "en": "CEALOV 20",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/6b22667d-8b15-4985-ad88-93920abc7262_1?c=2",
+  "file": "CEALOV+20+Carton-110-02-09.pdf"
+ },
+ {
+  "id": 6,
+  "license": "衛署藥製字第036322號",
+  "name": "依痛膠囊１００公絲（美克芬那梅）",
+  "en": "ETHOS CAPSULES 100MG (MECLOFENAMIC ACID)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/0a884fef-aedd-4be4-829a-5f950c65f1b5_0?c=2",
+  "file": "010363220003-106-10-06.pdf"
+ },
+ {
+  "id": 7,
+  "license": "衛署藥製字第048466號",
+  "name": "髮儂絲洗髮液",
+  "en": "Hair Notion Liquid",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/5938deb7-b0b4-4bb3-bc3b-1cc7bfd3ca16_0?c=2",
+  "file": "01048466_天良_髮儂絲洗髮液-外盒-108-09-05.pdf"
+ },
+ {
+  "id": 8,
+  "license": "衛署藥製字第011093號",
+  "name": "\"健康\" 咳得憐糖漿",
+  "en": "COTAINE SYRUP \"HEALTH\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/c41ce1d7-aa85-4040-aacb-bd0712409043?c=2",
+  "file": "衛署藥製字第011093號-20260113(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 9,
+  "license": "衛署藥製字第034124號",
+  "name": "\"杏輝\"紫菌素乳膏１毫克/公克",
+  "en": "GENTAMYCIN CREAM 1MG/GM \"SINPHAR\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/430e090d-0b6b-4cf8-b96b-a3080e307f80_4?c=2",
+  "file": "紫菌素乳膏1毫克／公克(450gm／罐)-外盒包裝-104-10-16(廠商自行上傳).pdf"
+ },
+ {
+  "id": 10,
+  "license": "衛部藥製字第061834號",
+  "name": "腹釋寧便通錠",
+  "en": "“UHC” MgO Tablets",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/7124c766-d9eb-46b0-883d-d5de2b1381a3?c=2",
+  "file": "20240513-008.pdf"
+ },
+ {
+  "id": 11,
+  "license": "衛署藥製字第055902號",
+  "name": "“元宙”舒閉解膜衣錠 25 毫克",
+  "en": "Mesacol F.C. Tablets 25mg“Y.C.”",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/71f7c6a8-d627-4c68-8d5d-348e15f7ac63?c=2",
+  "file": "衛署藥製字第055902號-20230504(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 12,
+  "license": "衛署藥製字第046871號",
+  "name": "卡多柔洗髮精 2%",
+  "en": "KADOZO SHAMPOO 2%",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/477fe2a0-a74b-4d04-9dfb-701c9771d4ed_0?c=2",
+  "file": "卡多柔洗髮精外盒-108-05-17.pdf"
+ },
+ {
+  "id": 13,
+  "license": "衛部藥輸字第029083號",
+  "name": "優挺力膜衣錠5毫克",
+  "en": "Udalis F.C. Tablets 5mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/6927120f-6e40-4d74-87fa-586003e2c54c?c=2",
+  "file": "衛部藥輸字第029083號-20260211-001.pdf"
+ },
+ {
+  "id": 14,
+  "license": "衛署罕藥輸字第000003號",
+  "name": "螯金拔注射劑",
+  "en": "DIMAVAL INJECTION SOLUTION",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/259caa80-a307-4e2b-b43a-cf96f7a8e142_2?c=2",
+  "file": "Dimaval+Injection_Ampoule+Label-106-12-26.pdf"
+ },
+ {
+  "id": 15,
+  "license": "衛署藥輸字第R00063號",
+  "name": "１３１－Ｉ碘化鈉治療膠囊",
+  "en": "SODIUM IODIDE (131 I) THERAPY CAPSULES",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/ce74361c-c802-460b-806f-d30161f19f52_0?c=2",
+  "file": "I-131+外盒包裝(2)-104-10-02(廠商自行上傳).pdf"
+ },
+ {
+  "id": 16,
+  "license": "衛署藥製字第056804號",
+  "name": "欣迪膜衣錠20毫克",
+  "en": "Simvastatin F.C. Tablets 20mg \"CYH\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/94d04d1d-e1ed-429e-aea4-bf5278385c54?c=2",
+  "file": "衛署藥製字第056804號-20221123-001.pdf"
+ },
+ {
+  "id": 17,
+  "license": "衛署藥製字第017082號",
+  "name": "適得止錠",
+  "en": "SIDUS TABLETS \"F.Y.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/fb107b03-9afc-40aa-95af-05e5619a5a47?c=2",
+  "file": "衛署藥製字第017082號-20260511(廠商自行上傳)-003.pdf"
+ },
+ {
+  "id": 18,
+  "license": "衛部藥製字第060906號",
+  "name": "\"國嘉\"美腹寧錠100毫克",
+  "en": "Mebeverine Tablets 100mg \"Kojar\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/0d9f9386-a0a5-4d3c-b0b0-f48bcb274081_1?c=2",
+  "file": "510609060003+鋁箔-110-09-30.pdf"
+ },
+ {
+  "id": 19,
+  "license": "衛部藥輸字第026560號",
+  "name": "吩妥拉口頰錠200微公克",
+  "en": "Fentora Buccal Tablets 200mcg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/4490ff2e-040c-471a-a3f5-e03f1a431882?c=2",
+  "file": "衛部藥輸字第026560號-20230327-002.pdf"
+ },
+ {
+  "id": 20,
+  "license": "衛署藥製字第049334號",
+  "name": "可舒炎眼藥水",
+  "en": "Curzolan Eye Drops",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/10175bc1-83a6-4fe5-a837-9056d6dbafb0_10?c=2",
+  "file": "可舒炎10ml標籤5D33-4-110-11-22(廠商自行上傳).pdf"
+ },
+ {
+  "id": 21,
+  "license": "衛部菌疫輸字第001246號",
+  "name": "隆保注射劑100 毫克 / 毫升",
+  "en": "OMVOH Injection 100 mg/ml",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/4e9f1f44-15c6-440a-8d8e-e880494aa56b?c=2",
+  "file": "20231204-006.pdf"
+ },
+ {
+  "id": 22,
+  "license": "衛署藥製字第055297號",
+  "name": "健痘凝膠",
+  "en": "Clearcin Gel",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/159586b2-f5e5-4619-b317-69d83c28c8dd_15?c=2",
+  "file": "健痘15g支盒(無香味)-104-10-24(廠商自行上傳).pdf"
+ },
+ {
+  "id": 23,
+  "license": "衛部藥製字第060318號",
+  "name": "瓦寧錠2.5毫克",
+  "en": "Uwarin Tablets 2.5mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/eb21a64f-cc07-4179-8bd1-7294acaea4a0_2?c=2",
+  "file": "510603180003-108-12-12.pdf"
+ },
+ {
+  "id": 24,
+  "license": "衛署藥製字第042658號",
+  "name": "\"信東\"歐普酪錠2.5毫克",
+  "en": "VOLBRO TABLETS 2.5mg (BROMOCRIPTINE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/3567b453-bc73-45f4-afe8-9265bbe39fc7_0?c=2",
+  "file": "010426580004-105-01-30.pdf"
+ },
+ {
+  "id": 25,
+  "license": "衛署藥製字第023819號",
+  "name": "可得康膠囊",
+  "en": "CODECON CAPSULES",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/ece0eeef-c99c-4478-bc59-a164186a3eb7_1?c=2",
+  "file": "可得康標籤-107-04-04.pdf"
+ },
+ {
+  "id": 26,
+  "license": "衛署藥輸字第R00071號",
+  "name": "檸檬酸錠（ＧＡ－６７）注射劑",
+  "en": "GALLIUM CITRATE GA67 INJ.",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/676a3af0-a7e9-459c-80e8-812d8f218816_3?c=2",
+  "file": "Ga-67+外包裝(4)-104-10-02(廠商自行上傳).pdf"
+ },
+ {
+  "id": 27,
+  "license": "衛署藥製字第047406號",
+  "name": "可柔膚乳膏",
+  "en": "DERMOFUTE CREAM",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e2a4aac3-aee5-47aa-bc1d-73eeb3de6700?c=2",
+  "file": "衛署藥製字第047406號-20221103-002.pdf"
+ },
+ {
+  "id": 28,
+  "license": "衛署藥製字第017320號",
+  "name": "\"漁人\" 咳安糖漿",
+  "en": "KER AN SYRUP \"F.M.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/bcc79540-2880-4673-81c1-da3632da66ca_2?c=2",
+  "file": "漁人咳安糖漿-104-09-18(廠商自行上傳).pdf"
+ },
+ {
+  "id": 29,
+  "license": "衛署藥製字第014184號",
+  "name": "去氫羥化腎上腺皮質素錠",
+  "en": "PREDNISOLONE TABLETS \"WINSTON\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/4722dee3-5e9a-4348-ae4c-f88852d90ca4_0?c=2",
+  "file": "010141840001.pdf"
+ },
+ {
+  "id": 30,
+  "license": "衛部藥製字第061523號",
+  "name": "豪思得持續性藥效錠3毫克",
+  "en": "Donvex CORS Tablets 3 mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/18de9c63-0039-42bd-9cf2-6896b4ecae28?c=2",
+  "file": "衛部藥製字第061523號-20250714(廠商自行上傳)-002.pdf"
+ },
+ {
+  "id": 31,
+  "license": "衛署藥製字第023488號",
+  "name": "胃可立健錠",
+  "en": "ULCOGEN TABLETS",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/0f6ea25c-950b-4931-9209-34543e60224e?c=2",
+  "file": "衛署藥製字第023488號-20231128-001.pdf"
+ },
+ {
+  "id": 32,
+  "license": "衛署藥輸字第022387號",
+  "name": "鈉催離持續性藥效膜衣錠１．５毫克",
+  "en": "NATRILIX SR FILM-COATED TABLETS 1.5MG",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/fcda8e90-2a7f-483d-8ec1-91038dc92f50?c=2",
+  "file": "衛署藥輸字第022387號-20251013(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 33,
+  "license": "衛署藥製字第003128號",
+  "name": "怡爾康糖衣錠",
+  "en": "ERCON S.C. TABLETS",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/df4ca0ef-b393-4728-a705-e2efda3376d8?c=2",
+  "file": "衛署藥製字第003128號-20250311-001.pdf"
+ },
+ {
+  "id": 34,
+  "license": "衛署藥製字第033288號",
+  "name": "膚樂星乳膏０．０５％（氟欣諾能）",
+  "en": "FLUSIN CREAM 0.05% \"M.T.\" (FLUOCINONIDE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e863d046-970a-4b93-ae1b-51af8a6e0705?c=2",
+  "file": "衛署藥製字第033288號-20221102-001.pdf"
+ },
+ {
+  "id": 35,
+  "license": "衛署藥製字第032135號",
+  "name": "\"五福\" 滴目露眼藥水０．５％（第莫洛）",
+  "en": "TIMOLOL OPHTHALMIC SOLUTION 0.5% \"WU-FU\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/56f090e6-abe0-4f5c-90e0-cc97b410cad1_0?c=2",
+  "file": "滴目露外盒照片-104-09-25(廠商自行上傳).pdf"
+ },
+ {
+  "id": 36,
+  "license": "衛部藥製字第060994號",
+  "name": "除菌優殺菌水溶液2% (克羅希西定)",
+  "en": "Safeyu Antiseptic Liquid 2% (Chlorhexidine)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/92d82206-e312-4593-8694-2885d6b487ca_1?c=2",
+  "file": "1.6.2+除菌優標貼(無色)-111-01-04.pdf"
+ },
+ {
+  "id": 37,
+  "license": "衛署藥製字第057280號",
+  "name": "\"大豐\"抒敏膜衣錠60毫克",
+  "en": "\"T.F.\" Su-min F.C. Tablets 60mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/9d5a6438-5f11-4d76-b189-60a37c5dac41_2?c=2",
+  "file": "抒敏膜衣錠+60mg+1000T-104-11-23(廠商自行上傳).pdf"
+ },
+ {
+  "id": 38,
+  "license": "衛署藥製字第037077號",
+  "name": "\"一成\"愛潤凝膠０．６毫克/公克",
+  "en": "LOVERIN GEL 0.6MG/ML \"SUC\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/7357037f-d582-4442-9b24-1a774bf62299_0?c=2",
+  "file": "213+標籤-104-12-04(廠商自行上傳).pdf"
+ },
+ {
+  "id": 39,
+  "license": "衛署藥輸字第023913號",
+  "name": "津普速 口溶錠5毫克",
+  "en": "ZYPREXA ZYDIS 5MG ORODISPERSIBLE TABLETS",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/1a6c1dea-9063-4b34-92d6-e2751f27012e?c=2",
+  "file": "衛署藥輸字第023913號-20260513(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 40,
+  "license": "內衛藥製字第002638號",
+  "name": "柏那明錠",
+  "en": "VENAMINE TABLETS",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/13d725bc-1163-40ea-8f52-97da0dba5da0_1?c=2",
+  "file": "柏那明仿單、標籤、外盒變更-108-07-18.pdf"
+ },
+ {
+  "id": 41,
+  "license": "內衛藥製字第005541號",
+  "name": "賜百力口服液",
+  "en": "TZUPARA ORAL LIQUID",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/0cfc3078-e3fd-4e30-94c8-04439526d354_0?c=2",
+  "file": "8賜百力口服液標籤005541-104-09-28(廠商自行上傳).pdf"
+ },
+ {
+  "id": 42,
+  "license": "衛署藥輸字第023203號",
+  "name": "使肺泰２５０準納乾粉吸入劑",
+  "en": "SERETIDE 250 ACCUHALER INHALATION POWDER",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/b5d6c9e5-096d-4671-9084-b464721ef135?c=2",
+  "file": "衛署藥輸字第023203號-20230513(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 43,
+  "license": "衛署藥製字第040100號",
+  "name": "\"瑞士\"痛舒膜衣錠７５０毫克",
+  "en": "DISAL F.C. TABLETS 750 MG (SALSALATE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/5b29007c-269b-4458-8454-6cafc806dcfc_1?c=2",
+  "file": "D21-依1051408610公告變更DOH+刪儲存+上光盒-106-06-03.pdf"
+ },
+ {
+  "id": 44,
+  "license": "衛署藥製字第049530號",
+  "name": "舒眼康眼用懸浮液",
+  "en": "Fluzocon Eye Drops",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/17745e21-775f-484a-91d4-be125909ccc5?c=2",
+  "file": "衛署藥製字第049530號-20221114-002.pdf"
+ },
+ {
+  "id": 45,
+  "license": "衛署藥製字第049236號",
+  "name": "安立婷 錠 1.5 毫克",
+  "en": "Anlitin Tablets 1.5 mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/cf7c03bd-88da-4286-8bcd-ccc7319c09b9_5?c=2",
+  "file": "SCN0020H-04-Anlitin1.5-BX-印刷廠回稿(2022.01.03)-111-05-26(廠商自行上傳).pdf"
+ },
+ {
+  "id": 46,
+  "license": "衛署藥製字第036998號",
+  "name": "舒寧內服液１．２５公絲/公撮（杜西拉明）",
+  "en": "SENECTIN SOLUTION 1.25MG/ML (DOXYLAMINE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/3fc62137-6c4f-4425-a274-fb68a327677c_0?c=2",
+  "file": "S79-舒寧內服液-排(地址)-104-12-15(廠商自行上傳).pdf"
+ },
+ {
+  "id": 47,
+  "license": "衛署藥製字第009390號",
+  "name": "惠普碘藥水",
+  "en": "POVIDONE-IODINE SOLUTION",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e420a38f-f3b2-493a-8a11-812ec72588a9_3?c=2",
+  "file": "惠普碘藥水(衛署藥製009390號)_外盒-108-01-14.pdf"
+ },
+ {
+  "id": 48,
+  "license": "衛署藥製字第031878號",
+  "name": "\"聯邦\"待免暈注射液５０毫克/毫升（氯苯鹼二苯安明）",
+  "en": "DIMEN INJECTION 50MG/ML (DIMENHYDRINATE) \"UNION\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/2ed6b809-eae7-4d51-96ff-4f1e25cf7cc4_0?c=2",
+  "file": "01031878標籤-104-09-15.pdf"
+ },
+ {
+  "id": 49,
+  "license": "衛署藥製字第040523號",
+  "name": "\"杏輝\"杏緩妥錠100公絲（鹽酸查諾頓）",
+  "en": "CIRZODONE TABLET 100MG \"SINPHAR\" (TRAZODONE HYDROCHLORIDE) ",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/0225718f-dd29-41bf-8d7c-af403946f156_0?c=2",
+  "file": "杏緩妥錠100公絲(10`S／片x10片／盒)-外盒包裝-104-10-02(廠商自行上傳).pdf"
+ },
+ {
+  "id": 50,
+  "license": "衛部菌疫輸字第001133號",
+  "name": "杜避炎注射劑200毫克",
+  "en": "Dupixent solution for injection 200mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/6da64a35-8098-4f7d-8ec1-1e9c2f41571e?c=2",
+  "file": "衛部菌疫輸字第001133號-20261110(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 51,
+  "license": "衛署藥製字第055985號",
+  "name": "美獲平膜衣錠 850 毫克",
+  "en": "Metfopin F.C. Tablets 850mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e409e5f8-98af-4e44-bed5-9abc96411ebd?c=2",
+  "file": "衛署藥製字第055985號-20250521-001.pdf"
+ },
+ {
+  "id": 52,
+  "license": "衛署藥輸字第024275號",
+  "name": "利憶靈持續性藥效膠囊8毫克",
+  "en": "REMINYL PROLONGED RELEASE CAPSULES 8MG",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/bee79c37-33b6-4c13-8fd8-4ecbef1556d7_11?c=2",
+  "file": "Reminyl+PR+Cap+8mg-foil-105-12-13.pdf"
+ },
+ {
+  "id": 53,
+  "license": "衛署藥製字第025760號",
+  "name": "“利達”舒痰散４０毫克",
+  "en": "CYSTIN POWDER 40MG/GM \"LITA\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/85c2456b-370b-4bbd-b6d1-740b222626b8_2?c=2",
+  "file": "ASG-舒痰散40毫克外盒-107-01-03.pdf"
+ },
+ {
+  "id": 54,
+  "license": "衛署藥製字第023796號",
+  "name": "\"回春堂\"美可能陰道栓劑（亦可那挫）",
+  "en": "ECORIN VAGINAL SUPPOSITORY \"H.C.T.\" (ECONAZOLE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/50fa0b0c-58fe-4df6-9e8f-8bab6441f60b_0?c=2",
+  "file": "DUN042+回春堂美可能陰道栓劑+外盒-104-09-26(廠商自行上傳).pdf"
+ },
+ {
+  "id": 55,
+  "license": "衛署藥製字第004845號",
+  "name": "膚敏樂水溶性軟膏",
+  "en": "FUMEROL CREAM",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/70b3fccd-c257-4418-b943-3dac8323055b?c=2",
+  "file": "衛署藥製字第004845號-20230116-001.pdf"
+ },
+ {
+  "id": 56,
+  "license": "衛署藥製字第048024號",
+  "name": "呼益發泡錠600毫克",
+  "en": "Mucopd Effervescent Tablets 600mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/27f70bb9-d35e-44ea-bc32-a471beff99e5_1?c=2",
+  "file": "010480240002.pdf"
+ },
+ {
+  "id": 57,
+  "license": "衛部藥製字第061562號",
+  "name": "舒力威膜衣錠20毫克",
+  "en": "Standwell film-coated tablets 20 mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/cec25851-b5c8-4761-837c-39677c68a7ef?c=2",
+  "file": "衛部藥製字第061562號-20240109-001.pdf"
+ },
+ {
+  "id": 58,
+  "license": "衛署藥製字第026536號",
+  "name": "康胃平錠",
+  "en": "ALUMASIL TABLETS",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/2a8bcca7-836d-4a10-9bbb-0cf15b883054_0?c=2",
+  "file": "010265360003___20120622.pdf"
+ },
+ {
+  "id": 59,
+  "license": "衛部藥製字第058078號",
+  "name": "脂必妥膜衣錠2毫克",
+  "en": "PITAVOL F.C.TABLETS 2MG",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/40d81014-23b0-4035-b2cc-7c07b409f5bc_9?c=2",
+  "file": "脂必妥膜衣錠2毫克51058078外盒-107-06-28.pdf"
+ },
+ {
+  "id": 60,
+  "license": "衛署藥製字第034018號",
+  "name": "\"國嘉\" 得佳錠0.5毫克（迪皮質醇）",
+  "en": "DECA TABLETS 0.5MG (DEXAMETHASONE) \"KOJAR\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/4f461071-9f76-4524-9f7f-fda8d46c8853_0?c=2",
+  "file": "PT-30+得佳0.5-瓶-104-11-27(廠商自行上傳).pdf"
+ },
+ {
+  "id": 61,
+  "license": "衛署藥製字第027687號",
+  "name": "利巴阿民注射液",
+  "en": "LIBAAMIN INJECTION",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/f72e650a-160d-4ca7-9b10-057e993f408e_0?c=2",
+  "file": "010276870003.pdf"
+ },
+ {
+  "id": 62,
+  "license": "衛署藥製字第032319號",
+  "name": "健特膚乳膏",
+  "en": "GENTADERM CREAM",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/44a67120-e145-4c04-b2ab-f3c9407b7db8?c=2",
+  "file": "衛署藥製字第032319號-20260819-001.pdf"
+ },
+ {
+  "id": 63,
+  "license": "衛署藥製字第R00024號",
+  "name": "核研銦-111胜太銦腫瘤注射劑",
+  "en": "INER IN-111-PENTETREOTIDE INJECTION",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/01506299-ef92-4275-83c1-b2ce377ad6b7_1?c=2",
+  "file": "3.Pentetreotide盒標-104-10-14.pdf"
+ },
+ {
+  "id": 64,
+  "license": "衛部藥製字第061185號",
+  "name": "迪歐明膜衣錠500毫克",
+  "en": "Tiormy film-coated tablets 500mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/5b6d6f93-f9b4-46a7-a91f-0ee7487b5916?c=2",
+  "file": "衛部藥製字第061185號-20250821(廠商自行上傳)-001.pdf"
+ },
+ {
+  "id": 65,
+  "license": "衛署藥製字第029759號",
+  "name": "\"中美\"脈亦通膠囊0.5毫克",
+  "en": "MAIYITONG CAPSULES 0.5MG (METHYLCOBALAMIN)\"C.M.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/41256e11-7cb2-4a34-b17a-76f933e7baa0_4?c=2",
+  "file": "脈亦通-紙盒-106-06-13.pdf"
+ },
+ {
+  "id": 66,
+  "license": "衛署藥輸字第022770號",
+  "name": "肌弛適　注射液２公絲/公撮",
+  "en": "NIMBEX INJECTION 2MG/ML",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/25abc6db-5ecb-4e48-88a9-678e2815384f_0?c=2",
+  "file": "2022_外盒-111-02-23(廠商自行上傳).pdf"
+ },
+ {
+  "id": 67,
+  "license": "衛署藥製字第020418號",
+  "name": "〝中美〞舒達胃懸液劑",
+  "en": "SOF WELL SUSPENSION \"C.M.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/c25f2167-551e-425c-88b1-539c5f33a373_13?c=2",
+  "file": "舒達胃-檸檬口味-20ml盒-106-04-05.pdf"
+ },
+ {
+  "id": 68,
+  "license": "衛署藥製字第003971號",
+  "name": "小兒傷風克顆粒",
+  "en": "PEDIATRIC GRIPPETIN GRANULES",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/37532503-384f-496d-aeeb-ce8e9a0595eb_0?c=2",
+  "file": "小兒傷風克外盒-108-05-02.pdf"
+ },
+ {
+  "id": 69,
+  "license": "衛署菌疫輸字第000829號",
+  "name": "補施追安痺威疫苗",
+  "en": "boostrixTM polio",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/ec508642-91f3-41de-8499-3faee1e4abb4?c=2",
+  "file": "衛署菌疫輸字第000829號-20221007-002.pdf"
+ },
+ {
+  "id": 70,
+  "license": "衛部罕菌疫輸字第000052號",
+  "name": "賜壯骼皮下注射劑40毫克/毫升",
+  "en": "STRENSIQ 40 mg/ml solution for subcutaneous injection",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/9a614025-e9ab-499c-8403-aafda68d641b?c=2",
+  "file": "20241024-007.pdf"
+ },
+ {
+  "id": 71,
+  "license": "衛署藥製字第040659號",
+  "name": "賜福樂素口服懸液用顆粒25毫克/毫升",
+  "en": "CEFACLOR FOR ORAL SUSPENSION 25MG/ML \"SCB\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/37f6b578-5f46-4dbd-934c-5763e3a5790e_1?c=2",
+  "file": "賜福樂素口服懸液用顆粒25毫克毫升01040659標籤-109-09-28-109-09-30(廠商自行上傳).pdf"
+ },
+ {
+  "id": 72,
+  "license": "衛署藥製字第027027號",
+  "name": "利通膠囊",
+  "en": "SINULIN CAPSULES",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/c8d8d5b6-0075-4b8d-8d6b-7116004b91c8?c=2",
+  "file": "衛署藥製字第027027號-20260313-001.pdf"
+ },
+ {
+  "id": 73,
+  "license": "衛署藥製字第022459號",
+  "name": "\"政德\"見大黴素注射液１４０公絲/公撮",
+  "en": "GENTAMICIN INJECTION 140MG/ML \"GENTLE\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/04b26dad-07b9-4898-9a08-54e8a8bc380e?c=2",
+  "file": "衛署藥製字第022459號-20221202-002.pdf"
+ },
+ {
+  "id": 74,
+  "license": "衛署藥製字第048364號",
+  "name": "漢斯注射液",
+  "en": "Hanse Injection",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e7427af7-a240-4120-89f9-a444e17724db?c=2",
+  "file": "衛署藥製字第048364號-20230818-001.pdf"
+ },
+ {
+  "id": 75,
+  "license": "衛署藥製字第049648號",
+  "name": "“成大”莫尼可錠 7.5 毫克",
+  "en": "Meloxicam Tablets 7.5 mg“CHEN TA”",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/df21b814-df3a-467f-83eb-7b697fb295d0_1?c=2",
+  "file": "01049648+莫尼可-7.5mg-box+OK-106-02-20.pdf"
+ },
+ {
+  "id": 76,
+  "license": "衛部藥製字第058561號",
+  "name": "安心平錠2毫克",
+  "en": "Anxicam Tablets 2mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/9de3707b-6ea6-4d89-82fe-a646d6432fea?c=2",
+  "file": "衛部藥製字第058561號-20240116-002.pdf"
+ },
+ {
+  "id": 77,
+  "license": "衛署藥製字第033518號",
+  "name": "\"杏輝 \" 鹿茸荷爾蒙膠囊",
+  "en": "AN ANTLER HORMON CAPSULES \"SINPHAR\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/215a94e2-c3f1-45e6-a38f-c8fa1f61027c_4?c=2",
+  "file": "外盒-108-08-02.pdf"
+ },
+ {
+  "id": 78,
+  "license": "衛部藥製字第061995號",
+  "name": "\"濟生\"血液透析濃縮液CS-45A",
+  "en": "Hemodialysis concentrate CS-45A \"CHI SHENG\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/88357401-a923-4c44-b234-33d15e6db352?c=2",
+  "file": "20250812-001.pdf"
+ },
+ {
+  "id": 79,
+  "license": "衛署藥製字第031824號",
+  "name": "\"國嘉\" 欣美胃膜衣錠400毫克",
+  "en": "CIMEWELL F.C. TABLETS 400MG (CIMETIDINE) \"KOJAR\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/0a072a46-3087-45e4-9146-ef6ef5ff3132_1?c=2",
+  "file": "PF-09+欣美胃-60PTP-104-12-07(廠商自行上傳).pdf"
+ },
+ {
+  "id": 80,
+  "license": "衛部藥製字第061796號",
+  "name": "好孕到8%陰道凝膠",
+  "en": "Sopregnant 8% Vaginal Gel",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/768daeb2-4c32-4bfd-bc16-764972744dd8?c=2",
+  "file": "20240306-004.pdf"
+ },
+ {
+  "id": 81,
+  "license": "衛署藥輸字第018307號",
+  "name": "\"柏朗\"力保肪寧ＭＣＴ/ＬＣＴ注射液２０％",
+  "en": "LIPOFUNDIN MCT/LCT 20% I.V. INFUSION",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/8a484a5c-ac08-4fe2-b8a2-683ac38c8c09_7?c=2",
+  "file": "L#018307_Lipofundin+MCT+LCT+20%_標籤仿單-107-12-26.pdf"
+ },
+ {
+  "id": 82,
+  "license": "衛部菌疫輸字第001071號",
+  "name": "艾諾威長效第八因子注射劑500國際單位",
+  "en": "ADYNOVATE 500IU",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/9b8f64c4-9dac-46f8-b38c-ddb77eeb365a_0?c=2",
+  "file": "Adynovate+500_vial+label-110-06-28.pdf"
+ },
+ {
+  "id": 83,
+  "license": "衛署藥製字第038731號",
+  "name": "\"約克\"循保寧液9.6毫克/毫升",
+  "en": "Ginbonin Solution 9.6 mg/ml \"Y.K.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/ffe95f0c-7805-45a3-b25d-deae4043c146?c=2",
+  "file": "衛署藥製字第038731號-20240206-001.pdf"
+ },
+ {
+  "id": 84,
+  "license": "衛署藥製字第034088號",
+  "name": "\"井田\"抗吐錠10毫克(多普利杜)",
+  "en": "KANTUU TABLETS 10MG \"CHINTENG\"(DOMPERIDONE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/fdfdd556-7efa-46a0-b752-16788d78b5c2_3?c=2",
+  "file": "010340880004鋁箔-103-12-23.pdf"
+ },
+ {
+  "id": 85,
+  "license": "衛署藥製字第032950號",
+  "name": "\"羅得\"保胃平錠200公絲（希每得定）",
+  "en": "POUWEPIN TABLETS 200MG \"ROOT\" (CIMETIDINE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/19c57460-3729-4b8b-9fcd-4a040ce3e206_0?c=2",
+  "file": "PT-25-1-104-12-04(廠商自行上傳).pdf"
+ },
+ {
+  "id": 86,
+  "license": "衛署藥製字第036751號",
+  "name": "\"信東\"信得瑞注射劑",
+  "en": "SINTRIX FOR  INJECTION (CEFTRIAXONE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/913036ce-606a-4fd7-98b7-db2663a41043?c=2",
+  "file": "衛署藥製字第036751號-20250505-006.pdf"
+ },
+ {
+  "id": 87,
+  "license": "衛部藥製字第058524號",
+  "name": "\"正和\"樂益膚乳膏",
+  "en": "Ecosin Cream \"C.H.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/a682535e-f085-445b-a498-956defdb92f9?c=2",
+  "file": "衛部藥製字第058524號-20230109-001.pdf"
+ },
+ {
+  "id": 88,
+  "license": "衛署藥製字第021243號",
+  "name": "\"長安\"林德隆錠（貝他每松）",
+  "en": "LINDALONE TABLETS \"C.A.\"(BETAMETHASONE) ",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/8f670877-e722-48a3-830e-d63e7e72127b_1?c=2",
+  "file": "1096614904-01021243-標仿單-110-01-27.pdf"
+ },
+ {
+  "id": 89,
+  "license": "衛署藥製字第041680號",
+  "name": "〝生達〞注射用生理食鹽水",
+  "en": "NORMAL SALINE FOR INJ. \"STANDARD\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/03e91344-d0b4-473f-8c16-5f03a7ae4138_0?c=2",
+  "file": "Normal+Saline+inj+LB-104-12-06(廠商自行上傳).pdf"
+ },
+ {
+  "id": 90,
+  "license": "衛部藥製字第059050號",
+  "name": "樂安神口溶錠5毫克",
+  "en": "Lanapine Orally Disintegrating Tablets 5mg",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/ab44980d-c145-4b10-8288-b899d62965e2?c=2",
+  "file": "衛部藥製字第059050號-20250220(廠商自行上傳)-004.pdf"
+ },
+ {
+  "id": 91,
+  "license": "衛署藥製字第036723號",
+  "name": " 胃舒康液２％",
+  "en": "WESCON DROP 2%",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/ef5c9386-c58f-4b9a-8887-8090f41d268e_2?c=2",
+  "file": "胃舒康液2%鋁箔外盒-111-05-18.pdf"
+ },
+ {
+  "id": 92,
+  "license": "衛署藥製字第034355號",
+  "name": "\"大豐\"善克疹乳膏５０毫克/公克",
+  "en": "CYCLOUIR CREAM 50MG/GM \"T.F.\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e7ce79d7-a41b-4a40-94c5-13a760366471?c=2",
+  "file": "衛署藥製字第034355號-20230420-002.pdf"
+ },
+ {
+  "id": 93,
+  "license": "衛署成製字第009090號",
+  "name": "面麗達",
+  "en": "MELATUM",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/a8bc6238-f202-4f86-961a-c031483d697d_2?c=2",
+  "file": "面麗達支盒-107-11-26.pdf"
+ },
+ {
+  "id": 94,
+  "license": "衛署藥製字第005945號",
+  "name": "\"人生\"咳利止錠",
+  "en": "DEXTROMETHORPHAN TABLETS \"JEN SHENG\"",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/63dc5546-6d7f-46c0-a57e-88df8564c2cc_1?c=2",
+  "file": "咳利止標籤-107-05-08.pdf"
+ },
+ {
+  "id": 95,
+  "license": "衛署藥製字第022743號",
+  "name": "\"瑞士\"瑞胃得錠（希每得定）",
+  "en": "STOGAMET TABLETS \"SWISS\"(CIMETIDINE) ",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/bbbaf407-4588-4899-b0cf-b56757e301bf_0?c=2",
+  "file": "S68瑞胃得錠022743仿單+110.11.19-110-11-19(廠商自行上傳).pdf"
+ },
+ {
+  "id": 96,
+  "license": "衛署藥製字第031025號",
+  "name": "明康眼藥水（賜法每卓唑）",
+  "en": "MIN KON EYE SOLUTION (SULFAMETHOXAZOLE)",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/8c5dd024-f755-478a-911f-22689d72e759_1?c=2",
+  "file": "010310250003-110-04-22.pdf"
+ },
+ {
+  "id": 97,
+  "license": "衛署藥製字第057400號",
+  "name": "可尿安錠 20 毫克",
+  "en": "COLOLEX. TABLETS 20MG",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/256e9411-aa5a-4430-887f-00b0d42dda90_0?c=2",
+  "file": "020574000004___20130115.pdf"
+ },
+ {
+  "id": 98,
+  "license": "衛部藥輸字第028819號",
+  "name": "日方多喜錠",
+  "en": "Virutamin C Tablet",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/32389c23-8676-4c03-87b3-a44c61c07db3?c=2",
+  "file": "20241028-001.pdf"
+ },
+ {
+  "id": 99,
+  "license": "衛署藥製字第049954號",
+  "name": "噴可通噴鼻液 0.1%",
+  "en": "Pen Ke Tong Nasal Solution 0.1%",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/892bd8d9-b8e7-4e40-b054-b56d28b41d74_3?c=2",
+  "file": "010499540003噴可通花盒-109-06-30.pdf"
+ },
+ {
+  "id": 100,
+  "license": "衛部藥製字第059762號",
+  "name": "喜克輸液2毫克/毫升",
+  "en": "Xiclocin Infusion Solution 2mg/ml",
+  "url": "https://mcp.fda.gov.tw/insert/lablefiles/e2651464-0d38-496e-87f8-4eb6029bd22b_1?c=2",
+  "file": "喜克輸液外盒-106-10-26.pdf"
+ }
+]

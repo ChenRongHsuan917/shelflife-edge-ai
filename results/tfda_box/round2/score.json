@@ -1,0 +1,1441 @@
+{
+ "n": 100,
+ "summary": {
+  "correct": 55,
+  "refused": 45,
+  "wrong": 0
+ },
+ "rows": [
+  {
+   "id": 1,
+   "name": "乃克敏軟膏",
+   "license": "衛署藥製字第055940號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第055940號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8438151639861029
+   ]
+  },
+  {
+   "id": 2,
+   "name": "驅風好液",
+   "license": "衛署藥製字第035125號",
+   "outcome": "refused",
+   "note": "食藥署資料裡查不到這個許可證字號，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8448339972807013
+   ]
+  },
+  {
+   "id": 3,
+   "name": "“羅得”得安痛液（乙醯胺酚）",
+   "license": "衛署藥製字第031305號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.9169911886083668
+   ]
+  },
+  {
+   "id": 4,
+   "name": "明培膚朗糖衣錠",
+   "license": "衛署藥製字第017087號",
+   "outcome": "refused",
+   "note": "食藥署資料裡查不到這個許可證字號，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8836786383870004
+   ]
+  },
+  {
+   "id": 5,
+   "name": "\"大豐\"樂樂陰道錠100毫克",
+   "license": "衛部藥製字第060478號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥製字第060478號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8551203960113312
+   ]
+  },
+  {
+   "id": 6,
+   "name": "欣瘤伏 長效緩釋注射劑30毫克",
+   "license": "衛部藥輸字第027636號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第027636號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8737508797127268,
+    0.8762884286457094
+   ]
+  },
+  {
+   "id": 7,
+   "name": "\"十全\"達脈膠囊２公絲（鹽酸派拉唑辛）",
+   "license": "衛署藥製字第039962號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第039962號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7775051563348568
+   ]
+  },
+  {
+   "id": 8,
+   "name": "達菲林長效注射劑3.75毫克",
+   "license": "衛署藥輸字第024382號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥輸字第024382號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7651049292274654,
+    0.7537485207986394
+   ]
+  },
+  {
+   "id": 9,
+   "name": "\"成睿\" 感冒安液",
+   "license": "衛署藥製字第036513號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8332713286259344
+   ]
+  },
+  {
+   "id": 10,
+   "name": "釋磷美 膜衣錠 400 毫克",
+   "license": "衛署藥製字第055054號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第055054號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.6295910799077579,
+    0.8451197714574875,
+    0.8738349537326865
+   ]
+  },
+  {
+   "id": 11,
+   "name": "普達克爾注射液",
+   "license": "衛署藥製字第028535號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7890054550953209
+   ]
+  },
+  {
+   "id": 12,
+   "name": "理知浣腸液",
+   "license": "衛署成製字第014262號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8328755542635917
+   ]
+  },
+  {
+   "id": 13,
+   "name": "維帕特 100毫克膜衣錠",
+   "license": "衛部藥輸字第026285號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8485567528569238
+   ]
+  },
+  {
+   "id": 14,
+   "name": "\"永豐\"氯化鉀注射液300毫當量/公升",
+   "license": "衛部藥製字第058362號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7709798317934785
+   ]
+  },
+  {
+   "id": 15,
+   "name": "亞東氣體高雄廠醫用氧氣 (短期使用)",
+   "license": "衛署藥製字第054644號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第054644號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8451711175503669
+   ]
+  },
+  {
+   "id": 16,
+   "name": "維帕特糖漿 10毫克/毫升",
+   "license": "衛部藥輸字第026892號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第026892號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7173236023848224,
+    0.7869744483115417
+   ]
+  },
+  {
+   "id": 17,
+   "name": "\"健喬\"悅痰錠３０毫克（安布索）",
+   "license": "衛署藥製字第033203號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第033203號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8797504654744777
+   ]
+  },
+  {
+   "id": 18,
+   "name": "適胃康錠",
+   "license": "衛署藥製字第005721號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.886917923938255
+   ]
+  },
+  {
+   "id": 19,
+   "name": "保你明軟膏",
+   "license": "內衛藥製字第012173號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "內衛藥製字第012173號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8475067778712227,
+    0.8678319042637235,
+    0.8819709704680876
+   ]
+  },
+  {
+   "id": 20,
+   "name": "\"正和\"依不炎膜衣錠600毫克",
+   "license": "衛署藥製字第057236號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第057236號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8854197341052792,
+    0.8438474380970001,
+    0.5661490628651032
+   ]
+  },
+  {
+   "id": 21,
+   "name": "\"富邦\"皮利康乳膏",
+   "license": "衛署藥製字第024878號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.741396142396985
+   ]
+  },
+  {
+   "id": 22,
+   "name": "\"美時\"福流持續釋放錠400毫克(配妥西菲林)",
+   "license": "衛署藥製字第040399號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第040399號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8343850523233414,
+    0.868959877574653
+   ]
+  },
+  {
+   "id": 23,
+   "name": "派來福錠500毫克",
+   "license": "衛部藥輸字第026822號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.8875685357991518
+   ]
+  },
+  {
+   "id": 24,
+   "name": "衛欣保膜衣錠80毫克",
+   "license": "衛部藥製字第058190號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥製字第058190號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.9115635874320049,
+    0.8671858103738891,
+    0.7386563836286465
+   ]
+  },
+  {
+   "id": 25,
+   "name": "卡特斯眼用凝膠 0.2%",
+   "license": "衛署藥製字第055951號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第055951號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.860665374142783
+   ]
+  },
+  {
+   "id": 26,
+   "name": "易可寧 吸入劑",
+   "license": "衛署藥製字第048165號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第048165號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8645992380816762
+   ]
+  },
+  {
+   "id": 27,
+   "name": "納得復膜衣錠 5 毫克",
+   "license": "衛署藥製字第052617號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第052617號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8225758386982812,
+    0.830205463575867,
+    0.8637741773398881
+   ]
+  },
+  {
+   "id": 28,
+   "name": "利夫妥注射液",
+   "license": "衛署藥製字第030547號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8258572845689712
+   ]
+  },
+  {
+   "id": 29,
+   "name": "\"明德\" 欣保潤乳膏",
+   "license": "衛署藥製字第033967號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8430548261689104
+   ]
+  },
+  {
+   "id": 30,
+   "name": "諾你健N靜脈輸注液8%",
+   "license": "衛署藥輸字第020706號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.9144057194584782
+   ]
+  },
+  {
+   "id": 31,
+   "name": "唐鑫 75%酒精液",
+   "license": "衛署成製字第014632號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8644185125827789
+   ]
+  },
+  {
+   "id": 32,
+   "name": "保心律膠囊（尼非待平）",
+   "license": "衛署藥製字第024018號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第024018號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7294448857742643,
+    0.5516025575789365
+   ]
+  },
+  {
+   "id": 33,
+   "name": "\"衛達\"必莫痛錠３０公絲（尼夫平）",
+   "license": "衛署藥製字第027446號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.6817418152932078
+   ]
+  },
+  {
+   "id": 34,
+   "name": "立舒肌錠2毫克",
+   "license": "衛署藥製字第048176號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    null
+   ]
+  },
+  {
+   "id": 35,
+   "name": "\"長安\" 普腦錠0.25毫克",
+   "license": "衛署藥製字第036893號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.6513147093355656
+   ]
+  },
+  {
+   "id": 36,
+   "name": "髮得生髮液",
+   "license": "衛署藥製字第048427號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7699030138350822
+   ]
+  },
+  {
+   "id": 37,
+   "name": "\"壽元\" 邁可康外用液１０公絲/公撮（百弗那挫）",
+   "license": "衛署藥製字第035363號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第035363號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7781444569783551
+   ]
+  },
+  {
+   "id": 38,
+   "name": "可心歐膠囊2.5毫克",
+   "license": "衛部藥輸字第028924號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第028924號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8296835378688925,
+    0.8256977615786381
+   ]
+  },
+  {
+   "id": 39,
+   "name": "唯克感冒軟膠囊",
+   "license": "衛署藥輸字第025742號",
+   "outcome": "refused",
+   "note": "食藥署資料裡查不到這個許可證字號，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7854194902908911
+   ]
+  },
+  {
+   "id": 40,
+   "name": "立梭影注射劑8微升/毫升",
+   "license": "衛部藥輸字第026955號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第026955號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7897753118266982,
+    0.8400605735825557
+   ]
+  },
+  {
+   "id": 41,
+   "name": "\"華興\"痢止錠",
+   "license": "衛署藥製字第027019號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.9049123458142551
+   ]
+  },
+  {
+   "id": 42,
+   "name": "\"生達\"舒維速保膠囊２５０毫克（賜福力欣）",
+   "license": "衛署藥製字第040102號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.6532357639074325
+   ]
+  },
+  {
+   "id": 43,
+   "name": "\"約克\"可嗽平糖漿",
+   "license": "衛署藥製字第036067號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.5878398836191211
+   ]
+  },
+  {
+   "id": 44,
+   "name": "\"瑞士\"鹽酸四環黴素膠囊250毫克",
+   "license": "內衛藥製字第013913號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7687588095191925
+   ]
+  },
+  {
+   "id": 45,
+   "name": "安唯心A型肝炎疫苗(兒童用)",
+   "license": "衛部菌疫輸字第000981號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部菌疫輸字第000981號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7262547716759798,
+    0.7630770617240185,
+    0.9194977689296642
+   ]
+  },
+  {
+   "id": 46,
+   "name": "艾美隆乳膏",
+   "license": "衛署藥製字第040796號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8744434660673142
+   ]
+  },
+  {
+   "id": 47,
+   "name": "舒皮乳膏5%",
+   "license": "衛署藥製字第042772號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7929964885115623
+   ]
+  },
+  {
+   "id": 48,
+   "name": "癢掰掰乳膏",
+   "license": "衛部藥輸字第027169號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第027169號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7207104841868083
+   ]
+  },
+  {
+   "id": 49,
+   "name": "欣泛定量噴霧劑",
+   "license": "衛署藥製字第057808號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8492691733620383
+   ]
+  },
+  {
+   "id": 50,
+   "name": "肝癒仁膜衣錠0.5毫克",
+   "license": "衛部藥製字第058063號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥製字第058063號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8757132391134897
+   ]
+  },
+  {
+   "id": 51,
+   "name": "\"國嘉\"福康錠５０毫克（氟白普洛芬）",
+   "license": "衛署藥製字第036485號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第036485號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8672587382487762,
+    0.9321244704095941
+   ]
+  },
+  {
+   "id": 52,
+   "name": "“成大”療敏寧乳膏",
+   "license": "衛署藥製字第052360號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第052360號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8905337003239414
+   ]
+  },
+  {
+   "id": 53,
+   "name": "樺達舒痛喉片",
+   "license": "衛署藥輸字第024735號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥輸字第024735號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7333140835031733
+   ]
+  },
+  {
+   "id": 54,
+   "name": "“寶齡”富痛朗液２４毫克/毫升（乙醯胺酚）",
+   "license": "衛署藥製字第027998號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第027998號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.864023643732071
+   ]
+  },
+  {
+   "id": 55,
+   "name": "感冒糖漿",
+   "license": "衛署藥製字第034863號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.6199660179289904
+   ]
+  },
+  {
+   "id": 56,
+   "name": "\"瑞士\" 喜祿膠囊１５０毫克（思利馬林）",
+   "license": "衛署藥製字第039537號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第039537號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7659900938259795
+   ]
+  },
+  {
+   "id": 57,
+   "name": "\"生達\"衛痛錠",
+   "license": "衛署藥製字第042810號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第042810號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8183742316618358
+   ]
+  },
+  {
+   "id": 58,
+   "name": "血利持續性糖衣錠４００公絲（配妥西菲林）",
+   "license": "衛署藥製字第034157號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第034157號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.896407435621534
+   ]
+  },
+  {
+   "id": 59,
+   "name": "\"台灣東洋\" 速復利錠100毫克(賜芬匹拉隆)",
+   "license": "衛署藥製字第041673號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第041673號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.8181124475767028
+   ]
+  },
+  {
+   "id": 60,
+   "name": "\"應元\"痰必清錠８毫克（布朗信）",
+   "license": "衛署藥製字第039975號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第039975號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8693653725563212
+   ]
+  },
+  {
+   "id": 61,
+   "name": "必胰靈 錠 30毫克",
+   "license": "衛署藥製字第048753號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.43751573999380244
+   ]
+  },
+  {
+   "id": 62,
+   "name": "\"濟生\"新斯狄格明注射液",
+   "license": "內衛藥製字第000337號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.9125653266906738
+   ]
+  },
+  {
+   "id": 63,
+   "name": "憶寶膜衣錠10毫克",
+   "license": "衛部藥輸字第026752號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第026752號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8411474676614397
+   ]
+  },
+  {
+   "id": 64,
+   "name": "\"仙台\"胃腸消氣散",
+   "license": "衛署成製字第003392號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.6329847308753551
+   ]
+  },
+  {
+   "id": 65,
+   "name": "亞曼達液１０公絲/公撮（阿曼他定）",
+   "license": "衛署藥製字第029598號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第029598號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8177015508924211
+   ]
+  },
+  {
+   "id": 66,
+   "name": "羅亞達錠 10 毫克",
+   "license": "衛署藥製字第055904號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第055904號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8801859865585963
+   ]
+  },
+  {
+   "id": 67,
+   "name": "瘍康腸溶膜衣錠20毫克",
+   "license": "衛部藥製字第061182號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥製字第061182號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8350833240201918
+   ]
+  },
+  {
+   "id": 68,
+   "name": "禧濱膠囊20毫克",
+   "license": "衛署藥製字第057848號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第057848號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.8439141976482728
+   ]
+  },
+  {
+   "id": 69,
+   "name": "安保思樂錠200毫克",
+   "license": "衛署藥輸字第025466號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8083763358493646
+   ]
+  },
+  {
+   "id": 70,
+   "name": "金冠鎮癢消炎液",
+   "license": "衛署藥輸字第025735號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥輸字第025735號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7333760392074743,
+    0.6071364810144094
+   ]
+  },
+  {
+   "id": 71,
+   "name": "允消 康舒黴 液",
+   "license": "衛署藥製字第047849號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.661837186278968
+   ]
+  },
+  {
+   "id": 72,
+   "name": "感嗽安液",
+   "license": "衛署藥製字第022293號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8066237262397442
+   ]
+  },
+  {
+   "id": 73,
+   "name": "樂息喘咀嚼錠5毫克",
+   "license": "衛署藥製字第057905號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8540811475183143
+   ]
+  },
+  {
+   "id": 74,
+   "name": "\"葡萄王\"復炎膠囊20毫克(匹若卡)",
+   "license": "衛署藥製字第026472號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第026472號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8303959279349356,
+    0.5693936149279276,
+    0.8043701575791582
+   ]
+  },
+  {
+   "id": 75,
+   "name": "\"美西\" 四聯乳膏",
+   "license": "衛署藥製字第045804號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.8905806606635451
+   ]
+  },
+  {
+   "id": 76,
+   "name": "“楊森”多瑞喜穿皮貼片劑 25 微公克/小時",
+   "license": "衛署藥輸字第024841號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥輸字第024841號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8868502527475357
+   ]
+  },
+  {
+   "id": 77,
+   "name": "骨寶膠囊",
+   "license": "衛署藥製字第044210號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第044210號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.860284827373646
+   ]
+  },
+  {
+   "id": 78,
+   "name": "悅康持續藥效膠囊 75 毫克",
+   "license": "衛署藥製字第049453號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8346694031034607
+   ]
+  },
+  {
+   "id": 79,
+   "name": "康必舒錠8毫克",
+   "license": "衛部藥製字第058268號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥製字第058268號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.9142065228417863
+   ]
+  },
+  {
+   "id": 80,
+   "name": "淨菌膜衣錠100毫克",
+   "license": "衛署藥製字第057300號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.690294419725736
+   ]
+  },
+  {
+   "id": 81,
+   "name": "\"瑞士\" 痛寧膠囊（待克菲那）",
+   "license": "衛署藥製字第022971號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第022971號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7700866038600603
+   ]
+  },
+  {
+   "id": 82,
+   "name": "伯福黴素靜脈注射劑（西華塔瑞定）",
+   "license": "衛署藥製字第038861號",
+   "outcome": "refused",
+   "note": "許可證字號查到的藥和包裝文字對不上，可能是字號讀錯，請重拍字號",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.5272440099945435
+   ]
+  },
+  {
+   "id": 83,
+   "name": "”華貿”百痛康錠",
+   "license": "衛署藥製字第032955號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第032955號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8927281361214722
+   ]
+  },
+  {
+   "id": 84,
+   "name": "肺樂喜易利達184/55/22 mcg 乾粉吸入劑",
+   "license": "衛部藥輸字第028240號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第028240號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.821415161644971,
+    0.8915669411420822,
+    0.8930711646874746
+   ]
+  },
+  {
+   "id": 85,
+   "name": "\"鼻律清\"清鼻膠囊",
+   "license": "衛署藥製字第022573號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第022573號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8880712360438734
+   ]
+  },
+  {
+   "id": 86,
+   "name": "培爾吉平注射液１毫克/毫升",
+   "license": "衛署藥輸字第020021號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥輸字第020021號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7729087949100167
+   ]
+  },
+  {
+   "id": 87,
+   "name": "〝應元〞美海斯注射液10公絲 \\公撮（磷酸比多辛）",
+   "license": "衛署藥製字第025426號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.8631103280044737
+   ]
+  },
+  {
+   "id": 88,
+   "name": "\"五洲\" 癲癇樂美錠100毫克",
+   "license": "衛署藥製字第045592號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第045592號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.7293984723091126,
+    0.8838091337162516,
+    0.7867325832312172
+   ]
+  },
+  {
+   "id": 89,
+   "name": "〝羅得〞抗痛錠２０公絲（匹洛西卡）",
+   "license": "衛署藥製字第034986號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8248387050369511
+   ]
+  },
+  {
+   "id": 90,
+   "name": "優凡定膠囊500毫克(西華定)",
+   "license": "衛署藥製字第031073號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7730678278538916
+   ]
+  },
+  {
+   "id": 91,
+   "name": "\"南光\"吉多士注射液１０％",
+   "license": "衛署藥製字第029838號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第029838號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.8628993025597405
+   ]
+  },
+  {
+   "id": 92,
+   "name": "\"信東\"挺順膜衣錠100毫克",
+   "license": "衛部藥製字第059310號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.8198144623766774
+   ]
+  },
+  {
+   "id": 93,
+   "name": "\"汎生\"衛適康錠200毫克（斯比樂）",
+   "license": "衛署藥製字第040369號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第040369號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.7477538777935889
+   ]
+  },
+  {
+   "id": 94,
+   "name": "伏炎康膜衣錠100毫克",
+   "license": "衛部藥製字第058044號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛部藥製字第058044號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.9042811040150918
+   ]
+  },
+  {
+   "id": 95,
+   "name": "\"橫山\"麻解醒0.1毫克/毫升注射劑",
+   "license": "衛部藥輸字第028067號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛部藥輸字第028067號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.823445890484185,
+    0.8868502762870513,
+    0.874689018619912
+   ]
+  },
+  {
+   "id": 96,
+   "name": "抗治敏膠囊",
+   "license": "內衛藥製字第004789號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": false,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.7589875296797863
+   ]
+  },
+  {
+   "id": 97,
+   "name": "寧疤寧除荳口服膠囊",
+   "license": "衛署藥製字第033186號",
+   "outcome": "refused",
+   "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+   "got": "None",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.821250329100633
+   ]
+  },
+  {
+   "id": 98,
+   "name": "〝生達〞保胃懸乳液",
+   "license": "衛署藥製字第043945號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署藥製字第043945號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": true,
+   "conf": [
+    0.6641159086943941
+   ]
+  },
+  {
+   "id": 99,
+   "name": " 好視多眼用懸浮液0.02%",
+   "license": "衛署藥製字第045145號",
+   "outcome": "correct",
+   "note": "依許可證字號比對",
+   "got": "衛署藥製字第045145號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": false,
+   "has_text_layer": false,
+   "conf": [
+    0.9168100357055664
+   ]
+  },
+  {
+   "id": 100,
+   "name": "''成大''漱淨漱口水",
+   "license": "衛署成製字第016214號",
+   "outcome": "correct",
+   "note": "依許可證號碼和成分比對",
+   "got": "衛署成製字第016214號",
+   "ocr_saw_digits": true,
+   "pdf_text_has_license": true,
+   "has_text_layer": true,
+   "conf": [
+    0.8722905979141012,
+    0.8591858420842959,
+    0.8509557748382742
+   ]
+  }
+ ]
+}

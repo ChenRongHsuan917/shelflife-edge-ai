@@ -1,0 +1,16 @@
+[Unit]
+Description=Medicine OCR Telegram bot
+
+[Service]
+Type=simple
+WorkingDirectory=%h/medicine-ocr
+EnvironmentFile=%h/medicine-ocr/jetson.env
+Environment=PYTHONIOENCODING=utf-8
+ExecStart=/usr/bin/python3 -B %h/medicine-ocr/telegram_ocr.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
+

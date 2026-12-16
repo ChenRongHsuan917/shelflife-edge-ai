@@ -1,0 +1,157 @@
+{
+ "n_sampled": 1500,
+ "db_size": 19379,
+ "conditions": {
+  "clean": {
+   "label": "Clean text",
+   "n": 1500,
+   "correct": 1497,
+   "refused": 3,
+   "wrong": 0,
+   "correct_rate": 0.998,
+   "wrong_rate": 0.0,
+   "correct_ci95": [
+    0.9941360898953622,
+    0.9993196038425953
+   ],
+   "wrong_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ]
+  },
+  "lookalike": {
+   "label": "1 digit read as a look-alike letter (0→O, 8→B …)",
+   "n": 1500,
+   "correct": 1174,
+   "refused": 326,
+   "wrong": 0,
+   "correct_rate": 0.7826666666666666,
+   "wrong_rate": 0.0,
+   "correct_ci95": [
+    0.761086858850978,
+    0.8028023167111289
+   ],
+   "wrong_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ]
+  },
+  "digit_swap": {
+   "label": "1 digit read as another digit (3→8, 1→7 …)",
+   "n": 1500,
+   "correct": 0,
+   "refused": 1494,
+   "wrong": 6,
+   "correct_rate": 0.0,
+   "wrong_rate": 0.004,
+   "correct_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ],
+   "wrong_ci95": [
+    0.0018344611255964745,
+    0.008699627039008095
+   ]
+  },
+  "prefix": {
+   "label": "Prefix misread (署→暑, 藥→樂)",
+   "n": 1500,
+   "correct": 1497,
+   "refused": 3,
+   "wrong": 0,
+   "correct_rate": 0.998,
+   "wrong_rate": 0.0,
+   "correct_ci95": [
+    0.9941360898953622,
+    0.9993196038425953
+   ],
+   "wrong_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ]
+  },
+  "ingredients": {
+   "label": "Ingredient words missing 1 letter",
+   "n": 1500,
+   "correct": 1497,
+   "refused": 3,
+   "wrong": 0,
+   "correct_rate": 0.998,
+   "wrong_rate": 0.0,
+   "correct_ci95": [
+    0.9941360898953622,
+    0.9993196038425953
+   ],
+   "wrong_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ]
+  },
+  "no_license": {
+   "label": "License not captured (name only)",
+   "n": 1500,
+   "correct": 1174,
+   "refused": 326,
+   "wrong": 0,
+   "correct_rate": 0.7826666666666666,
+   "wrong_rate": 0.0,
+   "correct_ci95": [
+    0.761086858850978,
+    0.8028023167111289
+   ],
+   "wrong_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ]
+  },
+  "name_garbled": {
+   "label": "Name unreadable, ingredient words missing 1 letter",
+   "n": 1500,
+   "correct": 1467,
+   "refused": 33,
+   "wrong": 0,
+   "correct_rate": 0.978,
+   "wrong_rate": 0.0,
+   "correct_ci95": [
+    0.9692653403415061,
+    0.9842925343708306
+   ],
+   "wrong_ci95": [
+    2.168404344971009e-19,
+    0.002554524359480413
+   ]
+  }
+ },
+ "wrong_examples": [
+  {
+   "condition": "digit_swap",
+   "truth": "思爾媚乳膏",
+   "matched": "寶倍生凝膠"
+  },
+  {
+   "condition": "digit_swap",
+   "truth": "\"倍加麗\"浣腸",
+   "matched": "清痰片"
+  },
+  {
+   "condition": "digit_swap",
+   "truth": "友露安感冒膜衣錠",
+   "matched": "熱克寧錠"
+  },
+  {
+   "condition": "digit_swap",
+   "truth": "善寧持續性藥效膠囊400公絲",
+   "matched": "優汝喘持續性藥效錠400毫克"
+  },
+  {
+   "condition": "digit_swap",
+   "truth": "\"生展\"藥用硬空膠囊4號",
+   "matched": "\"生展\"藥用硬空膠囊1號"
+  },
+  {
+   "condition": "digit_swap",
+   "truth": "菲流達三價流感疫苗",
+   "matched": "伏流感疫苗"
+  }
+ ]
+}

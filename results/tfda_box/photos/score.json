@@ -1,0 +1,330 @@
+[
+ {
+  "file": "item_20260817_032020_772ff3_1.webp",
+  "route": "medium",
+  "conf": 0.913,
+  "chars": 432,
+  "name": null,
+  "expiry": null,
+  "truth": "衛署藥輸字第024808號",
+  "got": null,
+  "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+  "outcome": "refused"
+ },
+ {
+  "file": "item_20260817_075456_c098ad_0.webp",
+  "route": "medium",
+  "conf": 0.677,
+  "chars": 454,
+  "name": null,
+  "expiry": null,
+  "truth": null,
+  "got": null,
+  "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+  "outcome": "correct_refusal"
+ },
+ {
+  "file": "item_20260916_145028_69b4e3338ca7014f_1.webp",
+  "route": "medium",
+  "conf": 0.407,
+  "chars": 248,
+  "name": null,
+  "expiry": null,
+  "truth": "no_license_on_photo",
+  "got": null,
+  "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+  "outcome": "correct_refusal"
+ },
+ {
+  "file": "item_20260922_220158_7fc93e50a89020a5_1.webp",
+  "route": "medium",
+  "conf": 0.838,
+  "chars": 219,
+  "name": null,
+  "expiry": null,
+  "truth": "衛署藥製字第049833號",
+  "got": "衛署藥製字第049833號",
+  "note": "依許可證號碼和成分比對",
+  "outcome": "correct"
+ },
+ {
+  "file": "item_20260928_201610_a3561ddb74e992b0_1.webp",
+  "route": "medium",
+  "conf": 0.896,
+  "chars": 573,
+  "name": null,
+  "expiry": null,
+  "truth": "衛部藥製字第060898號",
+  "got": "衛部藥製字第060898號",
+  "note": "依許可證號碼和成分比對",
+  "outcome": "correct"
+ },
+ {
+  "file": "item_20261107_161944_125a90d6b8fc7e47_0.webp",
+  "route": "medium",
+  "conf": 0.8,
+  "chars": 534,
+  "name": null,
+  "expiry": null,
+  "truth": "衛署藥製字第050123號",
+  "got": "衛署藥製字第050123號",
+  "note": "依許可證號碼和成分比對",
+  "outcome": "correct"
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_1.jpg",
+  "route": "medium",
+  "conf": 0.677,
+  "chars": 207,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_10.jpg",
+  "route": "medium",
+  "conf": 0.833,
+  "chars": 468,
+  "name": "芳野小粒納豆紫蘇風助",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_11.jpg",
+  "route": "medium",
+  "conf": 0.407,
+  "chars": 86,
+  "name": null,
+  "expiry": null,
+  "truth": "衛部藥輸字第028168號",
+  "got": null,
+  "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+  "outcome": "refused"
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_12.jpg",
+  "route": "medium",
+  "conf": 0.601,
+  "chars": 475,
+  "name": "NAME雙活面堅果殺粉黑芝廣",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_13.jpg",
+  "route": "medium",
+  "conf": 0.611,
+  "chars": 452,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_14.jpg",
+  "route": "medium",
+  "conf": 0.753,
+  "chars": 341,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_2.jpg",
+  "route": "medium",
+  "conf": 0.843,
+  "chars": 589,
+  "name": null,
+  "expiry": null,
+  "truth": "衛署藥製字第039277號",
+  "got": "衛署藥製字第039277號",
+  "note": "依許可證號碼和成分比對",
+  "outcome": "correct"
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_22.jpg",
+  "route": "low",
+  "conf": 0.341,
+  "chars": 128,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_3.jpg",
+  "route": "medium",
+  "conf": 0.847,
+  "chars": 662,
+  "name": null,
+  "expiry": null,
+  "truth": "衛部藥輸字第026245號",
+  "got": "衛部藥輸字第026245號",
+  "note": "依許可證號碼和成分比對",
+  "outcome": "correct"
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_4.jpg",
+  "route": "low",
+  "conf": 0,
+  "chars": 0,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_5.jpg",
+  "route": "medium",
+  "conf": 0.881,
+  "chars": 329,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_6.jpg",
+  "route": "medium",
+  "conf": 0.828,
+  "chars": 756,
+  "name": "稱角藩小夥伴",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_7.jpg",
+  "route": "low",
+  "conf": 0.265,
+  "chars": 9,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_8.jpg",
+  "route": "medium",
+  "conf": 0.862,
+  "chars": 359,
+  "name": "斯巴達正咳銑",
+  "expiry": null,
+  "truth": null,
+  "got": null,
+  "note": "沒有拍到許可證字號，請拍有「字第…號」的那一面",
+  "outcome": "correct_refusal"
+ },
+ {
+  "file": "LINE_ALBUM_Dataset_261214_9.jpg",
+  "route": "medium",
+  "conf": 0.79,
+  "chars": 855,
+  "name": "柚柚柚柚(柚子果汁飲料|F品美型:合果蔬汁飲料丨凈含量",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_10.jpg",
+  "route": "medium",
+  "conf": 0.732,
+  "chars": 281,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_11.jpg",
+  "route": "medium",
+  "conf": 0.818,
+  "chars": 775,
+  "name": ":利捷維有醛維生素B群鐵E",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_12.jpg",
+  "route": "medium",
+  "conf": 0.898,
+  "chars": 312,
+  "name": "安博格有鹽奶油",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_13.jpg",
+  "route": "medium",
+  "conf": 0.839,
+  "chars": 218,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_14.jpg",
+  "route": "medium",
+  "conf": 0.674,
+  "chars": 226,
+  "name": "冰火",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_15.jpg",
+  "route": "medium",
+  "conf": 0.715,
+  "chars": 70,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_16.jpg",
+  "route": "medium",
+  "conf": 0.759,
+  "chars": 286,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_2.jpg",
+  "route": "medium",
+  "conf": 0.579,
+  "chars": 410,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_3.jpg",
+  "route": "medium",
+  "conf": 0.83,
+  "chars": 584,
+  "name": "園之味",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_4.jpg",
+  "route": "medium",
+  "conf": 0.709,
+  "chars": 511,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_5.jpg",
+  "route": "medium",
+  "conf": 0.724,
+  "chars": 445,
+  "name": null,
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_6.jpg",
+  "route": "medium",
+  "conf": 0.6,
+  "chars": 344,
+  "name": "葉利茶園業香柚茶●原料水蔗糖業莉意芬茶",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_7.jpg",
+  "route": "medium",
+  "conf": 0.709,
+  "chars": 329,
+  "name": "瑞穗巧克力調味乳品質符合CN3057調味",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_8.jpg",
+  "route": "medium",
+  "conf": 0.815,
+  "chars": 518,
+  "name": "通記紅柚茶王。成分:烏龍茶(水茶",
+  "expiry": null
+ },
+ {
+  "file": "LINE_ALBUM_test_261214_9.jpg",
+  "route": "medium",
+  "conf": 0.689,
+  "chars": 65,
+  "name": null,
+  "expiry": null
+ }
+]
